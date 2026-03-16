@@ -29,7 +29,15 @@ The application will be available at `http://localhost:5000/`. You can use the w
 
 ## Usage
 
-### Endpoint: `/ocr`
+### 1. Web UI (Recommended)
+
+Simply open your web browser and navigate to:
+```text
+http://localhost:5000/
+```
+From there, you can upload an image (e.g., an invoice or receipt) directly through the user interface, and the application will extract and display the text for you!
+
+### 2. REST API Endpoint: `/ocr`
 
 - **Method**: `POST`
 - **Body**: `multipart/form-data` containing the image file under the key `file`.
